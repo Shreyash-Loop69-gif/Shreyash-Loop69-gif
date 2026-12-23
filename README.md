@@ -1,7 +1,5 @@
-# Interactive 3D Globe
-
-## Direct Launch
-
-<a href="https://shreyash-loop69-gif.github.io/Shreyash-Loop69/" target="_blank">
-  <strong>Launch Interactive 3D Globe</strong>
-</a>
+<p align="center">
+  <a href="https://shreyash-loop69-gif.github.io/Shreyash-Loop69/" aria-label="Launch the interactive 3D globe">
+    <img src="./assets/banner.svg" alt="Shreyash Hallale - Interactive 3D Globe centered on Kolhapur, India" width="100%">
+  </a>
+</p>
