@@ -1,16 +1,16 @@
-[![Shreyash Hallale - CSBS engineer at KIT Kolhapur](./assets/banner.svg)](https://shreyash-loop69-gif.github.io/Shreyash-Loop69-gif/)
+[![Shreyash Hallale - B.Tech CSBS at KIT Kolhapur](./assets/banner.svg)](https://shreyash-loop69-gif.github.io/Shreyash-Loop69-gif/)
 
 <p align="center"><a href="https://shreyash-loop69-gif.github.io/Shreyash-Loop69-gif/"><strong>Open the live profile to spin the globe ↗</strong></a></p>
 
 <br><br>
 
-CSBS engineering student at KIT Kolhapur. I build practical applications, explore AI-assisted tools, and turn ideas into working systems.
+B.Tech CSBS student at KIT Kolhapur. I build practical applications, explore AI-assisted tools, and turn ideas into working systems.
 
 <br>
 
 | | |
 |---|---|
-| **01 — CSBS Engineer** | KIT Kolhapur |
+| **01 — B.Tech CSBS** | KIT Kolhapur |
 | **02 — Python Developer** | Applications and automation |
 | **03 — AI Explorer** | Gemini-assisted tools |
 | **04 — Builder** | Practical projects, shipped locally |
