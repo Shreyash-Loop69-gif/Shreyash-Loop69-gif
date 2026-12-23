@@ -51,7 +51,7 @@ A dark, interactive README page with a draggable 3D-style globe centered on Kolh
 </picture>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Shreyash-Loop69-gif/Shreyash-Loop69-gif/output/metrics.svg" alt="GitHub activity radar" width="720">
+  <img src="./assets/activity-graph.svg" alt="GitHub activity graph: 92% commits and 8% pull requests" width="460">
 </p>
 
 <br>

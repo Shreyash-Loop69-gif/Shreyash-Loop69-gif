@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="360" viewBox="0 0 460 360" role="img" aria-labelledby="title description">
+  <title id="title">GitHub activity graph</title>
+  <desc id="description">A simple activity graph showing 92 percent commits and 8 percent pull requests, with issues and code review as the other activity categories.</desc>
+  <rect width="460" height="360" fill="#0d1117"/>
+  <g fill="none" stroke="#3fb950" stroke-width="2.5">
+    <path d="M104 170H334"/>
+    <path d="M217 53V286"/>
+    <path d="M104 170L217 177L217 170Z" fill="#3fb950" fill-opacity=".35" stroke="none"/>
+  </g>
+  <g fill="#3fb950" stroke="#0d1117" stroke-width="2">
+    <circle cx="104" cy="170" r="5"/>
+    <circle cx="217" cy="177" r="5"/>
+  </g>
+  <g fill="#8b949e" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle">
+    <text x="217" y="41">Code review</text>
+    <text x="367" y="175" text-anchor="start">Issues</text>
+    <text x="56" y="167">92%</text>
+    <text x="58" y="187">Commits</text>
+    <text x="217" y="307">8%</text>
+    <text x="217" y="328">Pull requests</text>
+  </g>
+</svg>
