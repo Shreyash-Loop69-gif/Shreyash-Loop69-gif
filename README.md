@@ -1,4 +1,8 @@
+<div align="center">
+
 ![Shreyash Hallale Banner](https://raw.githubusercontent.com/Shreyash-Loop69-gif/Shreyash-Loop69-gif/main/assets/banner.svg)
+
+</div>
 
 ---
 
