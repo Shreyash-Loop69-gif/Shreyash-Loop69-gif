@@ -1,7 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg">
-  <img src="./assets/banner.svg" width="100%" alt="Shreyash Hallale - CSBS engineer at KIT Kolhapur">
-</picture>
+[![Shreyash Hallale - CSBS engineer at KIT Kolhapur](./assets/banner.svg)](https://shreyash-loop69-gif.github.io/Shreyash-Loop69-gif/)
+
+<p align="center"><a href="https://shreyash-loop69-gif.github.io/Shreyash-Loop69-gif/"><strong>Open the live profile to spin the globe ↗</strong></a></p>
 
 <br><br>
 
