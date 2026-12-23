@@ -42,7 +42,7 @@ A dark, interactive README page with a draggable 3D-style globe centered on Kolh
 
 <br>
 
-## Contributions
+## Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shreyash-Loop69-gif/Shreyash-Loop69-gif/output/github-contribution-grid-snake-dark.svg">
@@ -56,6 +56,6 @@ A dark, interactive README page with a draggable 3D-style globe centered on Kolh
 
 <br>
 
-## Elsewhere
+Thanks for stopping by.
 
-[Portfolio](https://shreyash-loop69-gif.github.io/Shreyash-Loop69-gif/) &nbsp; &nbsp; [GitHub](https://github.com/Shreyash-Loop69-gif)
+Happy Building ✨
