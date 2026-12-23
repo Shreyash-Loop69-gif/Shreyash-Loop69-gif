@@ -1,6 +1,6 @@
 <div align="center">
 
-![Shreyash Hallale Banner](./assets/banner.png)
+![Shreyash Hallale Banner](./assets/banner.svg)
 
 </div>
 
